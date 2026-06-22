@@ -1,0 +1,8 @@
+{
+  "name": "TriviaAI: Live Host Edition",
+  "description": "An immersive trivia game featuring a real-time AI host with customizable personalities, powered by Gemini Live API and Google Search grounding.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
